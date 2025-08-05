@@ -1,0 +1,103 @@
+.container {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  animation: fadeIn 0.5s;
+}
+
+.loading p {
+  margin-top: 16px;
+  color: #666;
+}
+
+.form-container {
+  margin-top: 20px;
+  animation: fadeIn 0.5s;
+}
+
+.user-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.full-width {
+  width: 100%;
+}
+
+.validating-icon {
+  color: #2196f3;
+  animation: spin 1s linear infinite;
+}
+
+mat-form-field {
+  transition: all 0.3s ease;
+}
+
+mat-form-field:hover {
+  transform: translateY(-2px);
+}
+
+.form-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+  gap: 16px;
+}
+
+.form-actions button {
+  flex: 1;
+  transition: all 0.3s ease;
+}
+
+.form-actions button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.form-actions button[type="submit"] {
+  flex: 2;
+}
+
+mat-card {
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.08);
+  border-radius: 12px;
+  transition: box-shadow 0.3s ease;
+}
+
+mat-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.12);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  
+  .form-actions {
+    flex-direction: column;
+  }
+  
+  .form-actions button {
+    flex: none;
+  }
+} 

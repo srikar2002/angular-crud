@@ -1,0 +1,156 @@
+.container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+mat-card {
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.08), 0 1.5px 6px 0 rgba(0,0,0,0.04);
+  border-radius: 16px;
+  transition: box-shadow 0.3s;
+}
+mat-card:hover {
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.12), 0 3px 12px 0 rgba(0,0,0,0.08);
+}
+
+.actions {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.actions button {
+  transition: transform 0.15s, box-shadow 0.15s;
+  box-shadow: 0 2px 8px 0 rgba(33,150,243,0.08);
+}
+.actions button:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 4px 16px 0 rgba(33,150,243,0.16);
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  animation: fadeIn 0.7s;
+}
+
+.loading p {
+  margin-top: 16px;
+  color: #666;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+  animation: fadeIn 1.2s;
+}
+
+.no-users {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+  animation: fadeIn 0.7s;
+}
+
+.no-users mat-icon {
+  font-size: 48px;
+  width: 48px;
+  height: 48px;
+  color: #ccc;
+  margin-bottom: 16px;
+  animation: bounceIn 0.7s;
+}
+
+.no-users p {
+  color: #666;
+  font-size: 16px;
+  animation: fadeIn 1.2s;
+}
+
+.user-table {
+  width: 100%;
+  margin-top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px 0 rgba(33,150,243,0.04);
+  background: #fff;
+  animation: fadeIn 0.7s;
+}
+
+.user-table th {
+  font-weight: 600;
+  color: #333;
+  background: #f5f7fa;
+  letter-spacing: 0.5px;
+  transition: background 0.2s;
+}
+
+.user-table tr {
+  animation: fadeInRow 0.5s;
+}
+
+.user-table tr:hover {
+  background: #f0f7ff;
+  transition: background 0.2s;
+}
+
+.user-table td {
+  padding: 12px 8px;
+  transition: background 0.2s;
+}
+
+.user-table .mat-column-actions {
+  width: 150px;
+  text-align: center;
+}
+
+.user-table .mat-column-age {
+  width: 80px;
+}
+
+.user-table .mat-column-email {
+  min-width: 200px;
+}
+
+button[mat-icon-button] {
+  transition: background 0.2s, transform 0.15s;
+  border-radius: 50%;
+}
+button[mat-icon-button]:hover {
+  background: #e3f2fd;
+  transform: scale(1.15);
+}
+
+mat-paginator {
+  margin-top: 16px;
+  animation: fadeIn 0.7s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fadeInRow {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes bounceIn {
+  0% { transform: scale(0.7); opacity: 0; }
+  60% { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+  .user-table {
+    font-size: 14px;
+  }
+  .user-table .mat-column-email {
+    min-width: 150px;
+  }
+} 
